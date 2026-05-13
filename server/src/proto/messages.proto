@@ -1,0 +1,14 @@
+syntax = "proto2";
+
+message OTSetup {
+    required bytes public_key = 1;
+    required bytes random_seed = 2;
+}
+
+message OTResponse {
+    repeated bytes encrypted_values = 1;
+}
+
+message ShareResult {
+    required bytes server_share = 1;
+}

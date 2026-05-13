@@ -1,0 +1,3 @@
+/Users/home/Desktop/cypherock/cypherock-cot/server/build/CMakeFiles/server.dir
+/Users/home/Desktop/cypherock/cypherock-cot/server/build/CMakeFiles/edit_cache.dir
+/Users/home/Desktop/cypherock/cypherock-cot/server/build/CMakeFiles/rebuild_cache.dir
